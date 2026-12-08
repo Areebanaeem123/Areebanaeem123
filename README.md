@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hello there! 👋 I'm a passionate Frontend Developer and Machine Learning Engineer with a deep interest in deep neural networls and building impactful digital experiences. My journey in technology is driven by a love for crafting beautiful, user-friendly interfaces and developing intelligent systems powered by machine learning.<br>I specialize in frontend development and machine learning using Python, TensorFlow, and PyTorch, always striving to bridge the gap between seamless design and cutting-edge AI.<br>Join me as I explore, create, and contribute to the future of technology. 🚀<br>#FrontendDevelopment #MachineLearning #Python #TensorFlow #PyTorch #SoftwareEngineer<br><br>
+Hello there! 👋 I'm an AI Engineer with a deep interest in deep neural networks and building impactful digital experiences. My journey in technology is driven by a love for crafting beautiful, user-friendly interfaces and developing intelligent systems powered by machine learning.<br>I specialize in frontend development and machine learning using Python, TensorFlow, and PyTorch, always striving to bridge the gap between seamless design and cutting-edge AI.<br>Join me as I explore, create, and contribute to the future of technology. 🚀<br>#FrontendDevelopment #MachineLearning #Python #TensorFlow #PyTorch #SoftwareEngineer<br><br>
 
 
 # 💻 Tech Stack:
